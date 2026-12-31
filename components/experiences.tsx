@@ -3,11 +3,11 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
-import { process, projects, services } from '../lib/content';
+import { process as stages, projects, services } from '../lib/content';
 import { Arrow, Mark } from './brand';
 import { Button, Kicker } from './ui';
 
-const sample = 'Studio Clementine';
+const sample = 'Morning Roast';
 
 export function Offer() {
   const [name, setName] = useState('');
@@ -21,7 +21,7 @@ export function Offer() {
   },[])
   const example = name.trim() || sample;
   return <>
-    <div className="section-head offer-head"><div><Kicker>The CodeOren offer</Kicker><h2>Your launch kit.</h2></div>
+    <div className="section-head offer-head"><div><Kicker>The CodeOren offer</Kicker><h2>Your website.<br/><em>Your launch campaign.</em></h2></div>
       <div><h3>One website. Two free launch creatives.</h3><p>Start with a free personalized homepage concept. With a completed website development project, we also create your Meta ad and Instagram promotional Reel.</p></div>
     </div>
     <div className="offer-control"><label htmlFor="business-preview">See your business in the concept</label><input id="business-preview" maxLength={36} placeholder={sample} value={name} onChange={event => setName(event.target.value)}/></div>
@@ -29,12 +29,12 @@ export function Offer() {
       <figure className="offer-main">
         <div className="offer-browser">
           <div className="mock-top"><span>● ● ●</span><span>Homepage concept</span><span>↗</span></div>
-          <div className="sample-web"><span className="sample-brand">{example}</span><b>Make the<br/>everyday <em>bright.</em></b><span className="sample-chip">Explore the collection →</span></div>
+          <div className="sample-web"><span className="sample-brand">{example}</span><b>Make mornings<br/>memorable.</b><span className="sample-chip">Explore the collection →</span></div>
         </div>
         <figcaption><span>01 /</span> Free personalized demo</figcaption>
       </figure>
       <figure className="offer-ad">
-        <div className="ad-card"><div><Mark size={21}/><span><span>{example}</span><small>Illustrative Meta ad</small></span></div><div className="ad-art"><b>A brighter<br/>everyday.</b></div><div>Discover the collection <span>↗</span></div></div>
+        <div className="ad-card"><div><Mark size={21}/><span><span>{example}</span><small>Illustrative Meta ad</small></span></div><div className="ad-art"><b>Find your<br/>daily roast.</b></div><div>Discover the collection <span>↗</span></div></div>
         <figcaption><span>02 /</span> Meta ad creative</figcaption>
       </figure>
       <figure className="offer-reel">
@@ -149,12 +149,14 @@ export function Process() {
     };
   }, []);
   return <div className="process-layout">
-    <div className="process-intro"><Kicker>How we work</Kicker><h2>From first<br/>question to<br/>launch.</h2><div className="process-glyph" aria-hidden="true">{process[active][2]}</div></div>
-    <ol className="process-list" ref={items} style={{ '--stage': (active + 1) / process.length } as React.CSSProperties}>
-      {process.map(([name, description, glyph], index) => <li key={name} className={index === active ? 'current' : ''}><span>{String(index + 1).padStart(2, '0')}</span><div><h3>{name}</h3><p>{description}</p></div><span aria-hidden="true">{glyph}</span></li>)}
+    <div className="process-intro"><Kicker>How we work</Kicker><h2>From first<br/>question to<br/>launch.</h2><div className="process-glyph" aria-hidden="true">{stages[active][2]}</div></div>
+    <ol className="process-list" ref={items} style={{ '--stage': (active + 1) / stages.length } as React.CSSProperties}>
+      {stages.map(([name, description, glyph], index) => <li key={name} className={index === active ? 'current' : ''}><span>{String(index + 1).padStart(2, '0')}</span><div><h3>{name}</h3><p>{description}</p></div><span aria-hidden="true">{glyph}</span></li>)}
     </ol>
   </div>;
 }
+
+
 
 
 

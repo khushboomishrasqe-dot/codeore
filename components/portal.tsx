@@ -36,7 +36,8 @@ export default function Horizon(){
  <p>We design, build and test websites, apps and AI workflows for growing businesses.</p>
  <div className="paths"><Link href="/demo">Get a free demo <Arrow diagonal/></Link><a href="#selected">View work <Arrow/></a></div>
  </div>
- <div className="wrap filmbar"><a href="#selected"><Arrow/>Scroll to explore</a>
+ <div className="wrap filmbar"><a href="#questions"><Arrow/>Scroll to explore</a>
  <div><span>01 &nbsp; / &nbsp; Horizon</span><i/><button type="button" aria-label={playing?'Pause background video':'Play background video'}><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden><path d={playing?'M3 2H6V14H3ZM10 2H13V14H10Z':'M3 1L15 8 3 15Z'}/></svg></button></div></div>
  </section>
 }
+

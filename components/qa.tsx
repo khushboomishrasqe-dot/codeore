@@ -50,7 +50,7 @@ export function QAPlayground() {
   }
 
   return <div className="qa">
-    <div className="section-head qa-head"><div><Kicker>Inside quality assurance</Kicker><h2>What happens<br/>on the second tap?</h2></div><p>Try a common software issue. Switch to After and run the same interaction again.</p></div>
+    <div className="section-head qa-head"><div><Kicker>Inside quality assurance</Kicker><h2>Good experiences.<br/><em>No surprises.</em></h2></div><p>Try a common software issue. Switch to After and run the same interaction again.</p></div>
     <div className="qa-choices" aria-label="Testing scenarios">{scenarios.map((item, i) => <button type="button" key={item.label} aria-pressed={index === i} onClick={() => { reset(); setIndex(i); }}>{item.label}</button>)}</div>
     <div className="qa-layout">
       <div className="qa-simulation">
@@ -82,3 +82,4 @@ export function QAPlayground() {
     </div>
   </div>;
 }
+

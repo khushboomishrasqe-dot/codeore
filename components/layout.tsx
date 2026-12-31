@@ -34,7 +34,7 @@ export function ContactChannels() {
 export function Footer() {
   return <footer className="footer dark" data-tone="dark">
     <div className="wrap">
-      <div className="footer-head"><div><Kicker>Start a conversation</Kicker><h2>Your next big idea<br/>starts here.</h2></div><Button href="/contact">Let’s talk</Button></div>
+      <div className="footer-head"><div><Kicker>Start a conversation</Kicker><h2>Let’s make<br/><em>something happen.</em></h2></div><Button href="/contact">Let’s talk</Button></div>
       <div className="footer-links">
         <div><Location/><ContactChannels/></div>
         <nav aria-label="Footer navigation">{navigation.filter(([,href]) => href !== '/').map(([label, href]) => <Link key={href} href={href}>{label}</Link>)}</nav>
@@ -46,4 +46,5 @@ export function Footer() {
     </div>
   </footer>;
 }
+
 
