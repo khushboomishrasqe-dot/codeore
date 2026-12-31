@@ -9,8 +9,8 @@ export const brand = {
 };
 
 export const navigation = [
-  ['Home', '/'], ['Services', '/services'], ['Work', '/work'], ['About', '/about'],
-  ['Founder', '/founder'], ['Contact', '/contact'],
+  ['Home', '/'], ['Services', '/services'], ['Work', '/work'], ['Why CodeOren', '/benefits'], ['Our story', '/about'],
+  ['Vision', '/vision'],
 ];
 
 export const services = [
@@ -156,3 +156,4 @@ export const faq = [
   ['How will I know what is happening with the project?', 'We agree on deliverables, milestones and feedback points together so you can review progress throughout the project.'],
   ['Can you help after launch?', 'Yes. We agree on a support scope that can cover maintenance, improvements, testing and updates.'],
 ];
+
