@@ -2,9 +2,10 @@ import type { Metadata } from 'next';
 import '@fontsource-variable/manrope/wght.css';
 import '@fontsource/ibm-plex-mono/latin-400.css';
 import './globals.css';
-import '@fontsource/instrument-serif/latin-400-italic.css';
+
 import './studio.css';
 import './horizon.css';
+import './recording.css';
 import { Header } from '../components/chrome';
 import { Footer } from '../components/layout';
 import { brand } from '../lib/content';
@@ -30,9 +31,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     ...(channels.email ? { email: channels.email } : {}),
   };
   return <html lang="en" id="top"><body>
-    <Header/><main id="main" tabIndex={-1}>{children}</main><Footer/>
+    <Header/><main id="main" tabIndex={-1}>{children}</main><Footer/>{channels.whatsapp&&<a href={channels.whatsapp} className="wa31" target="_blank" rel="noopener noreferrer">☏ WhatsApp</a>}
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, '\\u003c') }}/>
   </body></html>;
 }
+
 
 
