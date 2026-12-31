@@ -16,3 +16,5 @@ The Three.js geometry, the KM monogram, and brand SVGs were authored in code.
 The ten-second silent mountain video and poster in public/film use an original AI-generated landscape with procedurally animated fog, light, sparks and meteors. The animation renderer in scripts/horizon.cpp takes a 1600 by 900 RGB24 base frame on stdin and outputs 240 RGB24 frames to stdout. Playback is 24 fps. The site uses the finished MP4 directly.
 
 The eight-second silent citrus campaign is illustrative. Its frames come from scripts/reel.mjs using the produce image. The Instagram and Meta concepts do not represent a real campaign.
+## Recording-based edition
+The stills in public/stories were cropped from the supplied CodeOren screen recording. For higher resolution, replace these files with your corresponding source photographs. The WhatsApp shortcut is enabled by PUBLIC_WHATSAPP_NUMBER (country code and digits only). Keep webhook secrets server-side.
