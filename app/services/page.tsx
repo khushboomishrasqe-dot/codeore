@@ -1,3 +1,5 @@
+import {Opener, Capabilities, Portfolio} from '../../components/editorial'
+import {Offer} from '../../components/experiences'
 import type { Metadata } from 'next';
 import { ServiceExplorer } from '../../components/experiences';
 import { Button, FAQs, PageHero, Section } from '../../components/layout';
@@ -7,8 +9,9 @@ export const metadata: Metadata = { title: 'Services', description: 'Explore Cod
 
 export default function Services() {
   return <>
-    <PageHero label="Capabilities" title="Built around your business."><p>From first impressions to the systems your team uses every day, we connect design, engineering and quality assurance.</p><Button href="/planner">Plan your project</Button></PageHero>
+    <Opener a="What’s your next" b="move?" pic="web" text="From the first customer visit to the tools your team uses, we build the experience around your business." /><Capabilities/><Section id="offer" className="kit31"><Offer/></Section>
     <Section tone="dark" className="services-section route-block"><ServiceExplorer/></Section>
     <Section><div className="editorial-grid"><h2>Before we start.</h2><FAQs items={faq}/></div></Section>
   </>;
 }
+
