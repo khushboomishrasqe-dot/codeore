@@ -1,3 +1,5 @@
+import {Opener, Capabilities, Portfolio} from '../../components/editorial'
+import Sequence from '../../components/sequence'
 import type { Metadata } from 'next';
 import { Manifesto, Process } from '../../components/experiences';
 import { Button, Kicker, PageHero, Section } from '../../components/layout';
@@ -13,8 +15,9 @@ const story = [
 ];
 export default function About() {
   return <>
-    <PageHero label="Our story · Hyderabad, India" title="Every great product begins with a question." visual={<div className="about-emblem"><Mark size={260}/></div>}><p>What would make this easier for the people who use it?</p><Button href="/founder" kind="secondary">Meet Khushi</Button></PageHero>
+    <Opener a="Every idea deserves a" b="chance." pic="team" text="CodeOren began with the belief that good businesses should be able to bring their ideas to life with a team that understands the journey." href="/founder" cta="Meet our founder"/><Sequence story/>
     {story.map(([label, title, description], i) => <Section key={label} tone={i === 2 ? 'dark' : 'light'} className="story-editorial"><div className="editorial-grid"><div><Kicker>{label}</Kicker><h2>{title}</h2></div><p className="lede">{description}</p></div></Section>)}
     <Section tone="dark"><Manifesto/></Section><Section><Process/></Section>
   </>;
 }
+
