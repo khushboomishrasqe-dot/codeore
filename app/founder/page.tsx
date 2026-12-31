@@ -1,3 +1,4 @@
+import {Opener, Capabilities, Portfolio} from '../../components/editorial'
 import type { Metadata } from 'next';
 import { Button, ContactChannels, Kicker, PageHero, Section } from '../../components/layout';
 import { Mark } from '../../components/brand';
@@ -6,10 +7,7 @@ export const metadata: Metadata = { title: 'Founder', description: 'Meet Khushbo
 
 export default function Founder() {
   return <>
-    <PageHero label="Khushboo Mishra · Founder, CodeOren" title="I believe the smallest details can make the biggest difference."
-      visual={<div className="founder-monogram" aria-label="Khushboo Mishra monogram"><div aria-hidden="true">KM<span>.<Mark size={45}/></span></div><small>Khushboo Mishra / Khushi</small></div>}>
-      <p>Game and software QA taught me to look at the little moments that tell people whether they can trust a product.</p>
-    </PageHero>
+    <Opener a="Big dreams deserve a" b="bold beginning." pic="team" text="Meet Khushboo Mishra, founder of CodeOren. Her work in software and game QA shaped the way we build." />
     <Section className="founder-letter"><div className="editorial-grid">
       <div><Kicker>A note from Khushi</Kicker><h2>Look beyond the screen.</h2></div>
       <div className="founder-copy"><p>Working in quality assurance taught me to look beyond what appears on the screen.</p>
@@ -22,3 +20,4 @@ export default function Founder() {
     </div></Section>
   </>;
 }
+
